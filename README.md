@@ -1,4 +1,5 @@
 # Black Friday Burst Traffic Simulation
+![unnamed](https://github.com/user-attachments/assets/343c53ff-877a-43a8-8829-7a7941b98061)
 
 A data engineering project that simulates and solves the **Black Friday burst traffic problem** - sudden spikes in events that can overwhelm Kafka consumers and processing systems.
 
