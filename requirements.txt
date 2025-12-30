@@ -1,0 +1,10 @@
+kafka-python>=2.0.3
+python-snappy>=0.7.0  # For Snappy compression support
+python-dotenv==1.0.0
+schedule==1.2.0
+# Optional dependencies (not required for basic Kafka functionality):
+# pandas>=2.2.0  # Only needed for Spark processing
+# numpy>=1.26.0  # Only needed for Spark processing
+# confluent-kafka==2.3.0  # Alternative Kafka client (requires librdkafka: brew install librdkafka)
+# pyspark==3.5.0  # Only needed for Spark backpressure demo
+
